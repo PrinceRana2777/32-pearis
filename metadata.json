@@ -1,0 +1,5 @@
+{
+  "name": "32 Pearls Dental Care Centre",
+  "description": "Premium dental clinic in New Delhi offering Root Canal, Implants, Aligners, and Braces with modern technology.",
+  "requestFramePermissions": ["geolocation"]
+}
